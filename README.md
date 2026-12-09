@@ -42,6 +42,7 @@ endmodule
 
 ```
 ### Testbench Program
+```
 // gedit tb3.v
 module tb3;
     reg A, B;
@@ -80,6 +81,7 @@ module tb3;
         #10 $finish;
     end
 endmodule
+```
 ### Truth Table
 
 
